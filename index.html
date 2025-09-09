@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="images/Снимок экрана от 2025-09-09 12-48-12.png" alt="">
+    <table>
+        <tr>
+            <td></td>
+            <td>m</td>
+            <td>n</td>
+            <td>k</td>
+        </tr>
+        <tr>
+            <td>Значения</td>
+            <td><input type="number" id="m_num" value="5.274"></td>
+            <td><input type="number" id="n_num" value="0.82"></td>
+            <td><input type="number" id="k_num" value="0.68"></td>
+        </tr>
+        <tr>
+            <td>Погрешности</td>
+            <td><input type="number" id="m_greh" value="0.002"></td>
+            <td><input type="number" id="n_greh" value="0.01"></td>
+            <td><input type="number" id="k_greh" value="0.02"></td>
+        </tr>
+        <tr>
+            <td>Относительные погрешности</td>
+            <td><span id="m_otn_greh"></span></td>
+            <td><span id="n_otn_greh"></span></td>
+            <td><span id="k_otn_greh"></span></td>
+        </tr>
+        <tr>
+            <td>Значение X</td>
+            <td><span id="znachenie_x"></span></td>
+        </tr>
+        <tr>
+            <td>Относительная погрешность X</td>
+            <td><span id="otn_x"></span></td>
+        </tr>
+        <tr>
+            <td>Абсолютная погрешность X</td>
+            <td><span id="abs_x"></span></td>
+        </tr>
+        <tr>
+            <td>Ответ: X =</td>
+            <td>1.6 x 10^-2</td>
+        </tr>
+    </table>
+    <button id="btn_get">Вычислить</button>
+</body>
+<script src="app.js"></script>
+</html>
